@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Generated data
+data/*.csv
+
+# Generated results
+results/*.csv
+results/*.log
+results/*.png
+
+# OS files
+.DS_Store
+Thumbs.db
